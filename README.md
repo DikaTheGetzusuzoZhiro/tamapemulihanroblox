@@ -1,0 +1,10 @@
+TAMA Recovery v17
+- Memperbaiki tabrakan menu pilihan antara Masalah dan Sudah berapa lama.
+- Kedua field sekarang tersusun vertikal agar menu dropdown tidak saling menimpa.
+- Dropdown tetap custom, ungu, dan smooth.
+- Pilihan durasi tetap: Baru terjadi hari ini, Minggu ini, Lebih dari 1 bulan, Lebih dari 1 tahun.
+
+
+Final update (2026-11-29):
+- Banner utama diganti menggunakan gambar banner terbaru dari pengguna.
+- Kontak WhatsApp diperbarui menjadi 089515000822 (tautan wa.me: 6289515000822).
